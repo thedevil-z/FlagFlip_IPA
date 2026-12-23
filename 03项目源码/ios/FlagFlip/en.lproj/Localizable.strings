@@ -1,0 +1,24 @@
+/* FlagFlip en */
+"app_name" = "FlagFlip";
+"home_brand" = "🚩 FlagFlip";
+"period_all" = "All";
+"period_year" = "This year";
+"period_month" = "This month";
+"period_pick" = "Pick…";
+"create_title" = "New flag";
+"create_submit" = "Create";
+"action_ok" = "OK";
+"action_cancel" = "Cancel";
+"accept_kept" = "Delivered";
+"accept_flipped" = "Flipped";
+"card_copy" = "Copy";
+"card_share" = "Share";
+"card_save" = "Save";
+"card_done" = "Done";
+"card_variant_next" = "Try another";
+"achievements_title" = "Achievement Wall";
+"board_rate" = "Keep rate";
+"growth_title" = "Growth trail";
+"empty_title" = "No flags yet";
+"toast_copied" = "Copied";
+"toast_saved_gallery" = "Saved %d photos";

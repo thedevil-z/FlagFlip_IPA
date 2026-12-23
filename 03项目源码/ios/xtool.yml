@@ -1,0 +1,6 @@
+version: 1
+bundleID: com.flagflip.app
+product: FlagFlip
+infoPath: Info.plist
+entitlementsPath: FlagFlip.entitlements
+iconPath: icon-1024.png

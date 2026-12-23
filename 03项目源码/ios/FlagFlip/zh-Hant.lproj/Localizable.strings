@@ -1,0 +1,8 @@
+/* FlagFlip zh-Hant */
+"app_name" = "FlagFlip";
+"period_all" = "全部";
+"period_year" = "今年";
+"period_month" = "本月";
+"board_rate" = "兌現率";
+"growth_title" = "成長軌跡";
+"achievements_title" = "成就牆";

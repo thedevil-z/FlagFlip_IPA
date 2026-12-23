@@ -1,0 +1,475 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		FF3000000000000000000001 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF2000000000000000000001 /* Models.swift */; };
+		FF3000000000000000000002 /* FlagFlipStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF2000000000000000000002 /* FlagFlipStore.swift */; };
+		FF3000000000000000000003 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF2000000000000000000003 /* Theme.swift */; };
+		FF3000000000000000000004 /* Helpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF2000000000000000000004 /* Helpers.swift */; };
+		FF3000000000000000000005 /* L10n.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF2000000000000000000005 /* L10n.swift */; };
+		FF3000000000000000000006 /* BoardStats.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF2000000000000000000006 /* BoardStats.swift */; };
+		FF3000000000000000000007 /* CardCopyText.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF2000000000000000000007 /* CardCopyText.swift */; };
+		FF3000000000000000000008 /* CardRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF2000000000000000000008 /* CardRenderer.swift */; };
+		FF3000000000000000000009 /* DemoNav.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF2000000000000000000009 /* DemoNav.swift */; };
+		FF300000000000000000000A /* DemoSeed.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF200000000000000000000A /* DemoSeed.swift */; };
+		FF300000000000000000000B /* FlagDueScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF200000000000000000000B /* FlagDueScheduler.swift */; };
+		FF300000000000000000000C /* MilestoneRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF200000000000000000000C /* MilestoneRules.swift */; };
+		FF300000000000000000000D /* ShareHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF200000000000000000000D /* ShareHelper.swift */; };
+		FF3000000000000000000010 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF2000000000000000000010 /* App.swift */; };
+		FF3000000000000000000011 /* HomeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF2000000000000000000011 /* HomeScreen.swift */; };
+		FF3000000000000000000012 /* CreateFlagScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF2000000000000000000012 /* CreateFlagScreen.swift */; };
+		FF3000000000000000000013 /* CardScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF2000000000000000000013 /* CardScreen.swift */; };
+		FF3000000000000000000014 /* AchievementWallScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF2000000000000000000014 /* AchievementWallScreen.swift */; };
+		FF3000000000000000000015 /* ChallengeScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF2000000000000000000015 /* ChallengeScreens.swift */; };
+		FF3000000000000000000016 /* CategoryBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF2000000000000000000016 /* CategoryBar.swift */; };
+		FF3000000000000000000017 /* FFUI.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF2000000000000000000017 /* FFUI.swift */; };
+		FF3000000000000000000018 /* FlagDetailSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF2000000000000000000018 /* FlagDetailSheet.swift */; };
+		FF3000000000000000000019 /* GrowthTimeline.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF2000000000000000000019 /* GrowthTimeline.swift */; };
+		FF300000000000000000001A /* PeriodPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF200000000000000000001A /* PeriodPicker.swift */; };
+		FF3000000000000000000027 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FF2000000000000000000027 /* Assets.xcassets */; };
+		FF3000000000000000000028 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = FF2000000000000000000028 /* Localizable.strings */; };
+		FF300000000000000000002E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = FF200000000000000000002E /* PrivacyInfo.xcprivacy */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		FF2000000000000000000001 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		FF2000000000000000000002 /* FlagFlipStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlagFlipStore.swift; sourceTree = "<group>"; };
+		FF2000000000000000000003 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		FF2000000000000000000004 /* Helpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Helpers.swift; sourceTree = "<group>"; };
+		FF2000000000000000000005 /* L10n.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = L10n.swift; sourceTree = "<group>"; };
+		FF2000000000000000000006 /* BoardStats.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardStats.swift; sourceTree = "<group>"; };
+		FF2000000000000000000007 /* CardCopyText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardCopyText.swift; sourceTree = "<group>"; };
+		FF2000000000000000000008 /* CardRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardRenderer.swift; sourceTree = "<group>"; };
+		FF2000000000000000000009 /* DemoNav.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoNav.swift; sourceTree = "<group>"; };
+		FF200000000000000000000A /* DemoSeed.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoSeed.swift; sourceTree = "<group>"; };
+		FF200000000000000000000B /* FlagDueScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlagDueScheduler.swift; sourceTree = "<group>"; };
+		FF200000000000000000000C /* MilestoneRules.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MilestoneRules.swift; sourceTree = "<group>"; };
+		FF200000000000000000000D /* ShareHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareHelper.swift; sourceTree = "<group>"; };
+		FF2000000000000000000010 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		FF2000000000000000000011 /* HomeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeScreen.swift; sourceTree = "<group>"; };
+		FF2000000000000000000012 /* CreateFlagScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateFlagScreen.swift; sourceTree = "<group>"; };
+		FF2000000000000000000013 /* CardScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardScreen.swift; sourceTree = "<group>"; };
+		FF2000000000000000000014 /* AchievementWallScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementWallScreen.swift; sourceTree = "<group>"; };
+		FF2000000000000000000015 /* ChallengeScreens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChallengeScreens.swift; sourceTree = "<group>"; };
+		FF2000000000000000000016 /* CategoryBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryBar.swift; sourceTree = "<group>"; };
+		FF2000000000000000000017 /* FFUI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FFUI.swift; sourceTree = "<group>"; };
+		FF2000000000000000000018 /* FlagDetailSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlagDetailSheet.swift; sourceTree = "<group>"; };
+		FF2000000000000000000019 /* GrowthTimeline.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrowthTimeline.swift; sourceTree = "<group>"; };
+		FF200000000000000000001A /* PeriodPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PeriodPicker.swift; sourceTree = "<group>"; };
+		FF2000000000000000000027 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FF2000000000000000000029 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		FF200000000000000000002A /* zh-Hant */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "zh-Hant.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		FF200000000000000000002B /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		FF200000000000000000002C /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/Localizable.strings; sourceTree = "<group>"; };
+		FF200000000000000000002D /* ko */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ko; path = ko.lproj/Localizable.strings; sourceTree = "<group>"; };
+		FF200000000000000000002E /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		FF2000000000000000000033 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FF2000000000000000000034 /* FlagFlip.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FlagFlip.entitlements; sourceTree = "<group>"; };
+		FF2000000000000000000040 /* FlagFlip.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FlagFlip.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FF6000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		FF1000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				FF1000000000000000000002 /* FlagFlip */,
+				FF2000000000000000000033 /* Info.plist */,
+				FF2000000000000000000034 /* FlagFlip.entitlements */,
+				FF1000000000000000000099 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FF1000000000000000000002 /* FlagFlip */ = {
+			isa = PBXGroup;
+			children = (
+				FF2000000000000000000010 /* App.swift */,
+				FF1000000000000000000003 /* Models */,
+				FF1000000000000000000004 /* Storage */,
+				FF1000000000000000000005 /* Theme */,
+				FF1000000000000000000006 /* Utils */,
+				FF1000000000000000000007 /* Views */,
+				FF2000000000000000000027 /* Assets.xcassets */,
+				FF2000000000000000000028 /* Localizable.strings */,
+				FF200000000000000000002E /* PrivacyInfo.xcprivacy */,
+			);
+			path = FlagFlip;
+			sourceTree = "<group>";
+		};
+		FF1000000000000000000003 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				FF2000000000000000000001 /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		FF1000000000000000000004 /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				FF2000000000000000000002 /* FlagFlipStore.swift */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		FF1000000000000000000005 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				FF2000000000000000000003 /* Theme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		FF1000000000000000000006 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				FF2000000000000000000004 /* Helpers.swift */,
+				FF2000000000000000000005 /* L10n.swift */,
+				FF2000000000000000000006 /* BoardStats.swift */,
+				FF2000000000000000000007 /* CardCopyText.swift */,
+				FF2000000000000000000008 /* CardRenderer.swift */,
+				FF2000000000000000000009 /* DemoNav.swift */,
+				FF200000000000000000000A /* DemoSeed.swift */,
+				FF200000000000000000000B /* FlagDueScheduler.swift */,
+				FF200000000000000000000C /* MilestoneRules.swift */,
+				FF200000000000000000000D /* ShareHelper.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		FF1000000000000000000007 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				FF1000000000000000000011 /* Home */,
+				FF1000000000000000000012 /* Create */,
+				FF1000000000000000000013 /* Card */,
+				FF1000000000000000000014 /* Achievements */,
+				FF1000000000000000000015 /* Challenge */,
+				FF1000000000000000000016 /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		FF1000000000000000000011 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				FF2000000000000000000011 /* HomeScreen.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		FF1000000000000000000012 /* Create */ = {
+			isa = PBXGroup;
+			children = (
+				FF2000000000000000000012 /* CreateFlagScreen.swift */,
+			);
+			path = Create;
+			sourceTree = "<group>";
+		};
+		FF1000000000000000000013 /* Card */ = {
+			isa = PBXGroup;
+			children = (
+				FF2000000000000000000013 /* CardScreen.swift */,
+			);
+			path = Card;
+			sourceTree = "<group>";
+		};
+		FF1000000000000000000014 /* Achievements */ = {
+			isa = PBXGroup;
+			children = (
+				FF2000000000000000000014 /* AchievementWallScreen.swift */,
+			);
+			path = Achievements;
+			sourceTree = "<group>";
+		};
+		FF1000000000000000000015 /* Challenge */ = {
+			isa = PBXGroup;
+			children = (
+				FF2000000000000000000015 /* ChallengeScreens.swift */,
+			);
+			path = Challenge;
+			sourceTree = "<group>";
+		};
+		FF1000000000000000000016 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				FF2000000000000000000016 /* CategoryBar.swift */,
+				FF2000000000000000000017 /* FFUI.swift */,
+				FF2000000000000000000018 /* FlagDetailSheet.swift */,
+				FF2000000000000000000019 /* GrowthTimeline.swift */,
+				FF200000000000000000001A /* PeriodPicker.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		FF1000000000000000000099 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FF2000000000000000000040 /* FlagFlip.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FF4000000000000000000001 /* FlagFlip */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FF8000000000000000000002 /* Build configuration list for PBXNativeTarget "FlagFlip" */;
+			buildPhases = (
+				FF6000000000000000000001 /* Sources */,
+				FF6000000000000000000002 /* Frameworks */,
+				FF6000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FlagFlip;
+			productName = FlagFlip;
+			productReference = FF2000000000000000000040 /* FlagFlip.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FF5000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2660;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					FF4000000000000000000001 = {
+						CreatedOnToolsVersion = 26.6;
+					};
+				};
+			};
+			buildConfigurationList = FF8000000000000000000001 /* Build configuration list for PBXProject "FlagFlip" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+				"zh-Hant",
+				ja,
+				ko,
+			);
+			mainGroup = FF1000000000000000000001;
+			productRefGroup = FF1000000000000000000099 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FF4000000000000000000001 /* FlagFlip */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FF6000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FF3000000000000000000027 /* Assets.xcassets in Resources */,
+				FF3000000000000000000028 /* Localizable.strings in Resources */,
+				FF300000000000000000002E /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FF6000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FF3000000000000000000001 /* Models.swift in Sources */,
+				FF3000000000000000000002 /* FlagFlipStore.swift in Sources */,
+				FF3000000000000000000003 /* Theme.swift in Sources */,
+				FF3000000000000000000004 /* Helpers.swift in Sources */,
+				FF3000000000000000000005 /* L10n.swift in Sources */,
+				FF3000000000000000000006 /* BoardStats.swift in Sources */,
+				FF3000000000000000000007 /* CardCopyText.swift in Sources */,
+				FF3000000000000000000008 /* CardRenderer.swift in Sources */,
+				FF3000000000000000000009 /* DemoNav.swift in Sources */,
+				FF300000000000000000000A /* DemoSeed.swift in Sources */,
+				FF300000000000000000000B /* FlagDueScheduler.swift in Sources */,
+				FF300000000000000000000C /* MilestoneRules.swift in Sources */,
+				FF300000000000000000000D /* ShareHelper.swift in Sources */,
+				FF3000000000000000000010 /* App.swift in Sources */,
+				FF3000000000000000000011 /* HomeScreen.swift in Sources */,
+				FF3000000000000000000012 /* CreateFlagScreen.swift in Sources */,
+				FF3000000000000000000013 /* CardScreen.swift in Sources */,
+				FF3000000000000000000014 /* AchievementWallScreen.swift in Sources */,
+				FF3000000000000000000015 /* ChallengeScreens.swift in Sources */,
+				FF3000000000000000000016 /* CategoryBar.swift in Sources */,
+				FF3000000000000000000017 /* FFUI.swift in Sources */,
+				FF3000000000000000000018 /* FlagDetailSheet.swift in Sources */,
+				FF3000000000000000000019 /* GrowthTimeline.swift in Sources */,
+				FF300000000000000000001A /* PeriodPicker.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		FF2000000000000000000028 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FF2000000000000000000029 /* zh-Hans */,
+				FF200000000000000000002A /* zh-Hant */,
+				FF200000000000000000002B /* en */,
+				FF200000000000000000002C /* ja */,
+				FF200000000000000000002D /* ko */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		FF7000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		FF7000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		FF7000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = FlagFlip.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K7CJDQF5F3;
+				PROVISIONING_PROFILE_SPECIFIER = flagflip-appstore;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FlagFlip;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.flagflip.app.K7CJDQF5F3;
+				PRODUCT_NAME = FlagFlip;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		FF7000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = FlagFlip.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = K7CJDQF5F3;
+				PROVISIONING_PROFILE_SPECIFIER = flagflip-appstore;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FlagFlip;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.flagflip.app.K7CJDQF5F3;
+				PRODUCT_NAME = FlagFlip;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FF8000000000000000000001 /* Build configuration list for PBXProject "FlagFlip" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF7000000000000000000001 /* Debug */,
+				FF7000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FF8000000000000000000002 /* Build configuration list for PBXNativeTarget "FlagFlip" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF7000000000000000000003 /* Debug */,
+				FF7000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FF5000000000000000000001 /* Project object */;
+}

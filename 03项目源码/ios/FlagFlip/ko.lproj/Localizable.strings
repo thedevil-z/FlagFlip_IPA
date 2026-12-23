@@ -1,0 +1,8 @@
+/* FlagFlip ko */
+"app_name" = "FlagFlip";
+"period_all" = "전체";
+"period_year" = "올해";
+"period_month" = "이번 달";
+"board_rate" = "달성률";
+"growth_title" = "성장 궤적";
+"achievements_title" = "성취 벽";

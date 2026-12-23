@@ -1,0 +1,39 @@
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.claude/
+
+# 构建产物
+**/build/
+**/.gradle/
+**/.kotlin/
+**/.build/
+**/DerivedData/
+*.ipa
+*.apk
+*.aab
+*.dSYM
+*.dSYM.zip
+
+# 本机 SDK 与签名材料（勿提交）
+**/local.properties
+**/keystore.properties
+*.jks
+*.keystore
+*.p12
+*.p8
+*.mobileprovision
+*.cer
+*.pem
+*.key
+*.csr
+p12-password.txt
+
+# 临时目录与日志
+**/.tmp/
+**/.tmp-*.txt
+
+# 截屏原图不入库；上架用 _di / _69 可按需提交
+**/_raw/
