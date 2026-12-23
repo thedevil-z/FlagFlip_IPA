@@ -1,5 +1,6 @@
-# 在 GitHub 托管的 macOS 26 跑者上用 Xcode 26.6 打 App Store IPA。
+# 在 GitHub 托管的 macOS 跑者上用 Xcode 26 打 App Store IPA。
 # 证书和描述文件只从仓库 Secrets 读取，不进 git。
+# macos-26 近期经常排不到跑者，改走 macos-15 上的 Xcode 26.3，SDK 仍是 iOS 26。
 name: iOS App Store
 
 on:
@@ -10,7 +11,7 @@ permissions:
 
 jobs:
   archive:
-    runs-on: macos-26
+    runs-on: macos-15
     timeout-minutes: 45
     defaults:
       run:
@@ -19,9 +20,9 @@ jobs:
       - name: 检出代码
         uses: actions/checkout@v7
 
-      - name: 选用 Xcode 26.6
+      - name: 选用 Xcode 26.3
         run: |
-          sudo xcode-select -s /Applications/Xcode_26.6.app
+          sudo xcode-select -s /Applications/Xcode_26.3.app
           xcodebuild -version
           xcodebuild -showsdks | grep -i iphoneos
 
